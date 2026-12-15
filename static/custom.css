@@ -75,7 +75,7 @@
 }
 
 /* Physical Hardware Buttons (Burgundy Finish) */
-.button {
+.ios-button {
     position: absolute;
     background: #4a1c24;
 }
