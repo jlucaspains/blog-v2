@@ -7,6 +7,8 @@
 {{- $manifest := (slice $manifestResource) | resources.Concat "assets/manifest.webmanifest" | resources.ExecuteAsTemplate "assets/manifest.webmanifest" . }}
 <link rel="manifest" href="{{ $manifest.RelPermalink }}">
 
+<link rel="stylesheet" type="text/css" href="/custom.css">
+
 {{- $serviceWorkerResource := resources.Get "js/service-worker.js" }}
 {{- $serviceWorker := (slice $serviceWorkerResource) | resources.Concat "assets/js/service-worker.js" }}
 <script defer crossorigin="anonymous" src="{{ $serviceWorker.RelPermalink }}"></script>
