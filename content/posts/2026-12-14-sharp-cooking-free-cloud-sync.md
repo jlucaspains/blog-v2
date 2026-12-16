@@ -19,23 +19,19 @@ A new preview version of Sharp Cooking is now available that introduces recipe s
 
 To try it out, first enable the feature in Preview Features page:
 
-{{< ios-screenshot src="/images/posts/sharp-cooking-options.png" alt="Test recipe" >}}
+{{< ios-screenshot src="/images/posts/sharp-cooking-options.png" alt="Sharp Cooking Options" >}}
 
 Login and authorize the Sharp Cooking app to view and update the data in SharpCooking app folder.
 
-![SpecKit Spec](../../static/images/posts/SpecKitSpec.png)
+{{< ios-screenshot src="/images/posts/sharp-cooking-sync-login.png" alt="Sharp Sync Login" >}}
 
-You can manually sync using the "Sync Now" button
+You can manually sync using the "Sync Now" button or enable the Automatic Sync feature to sync when you go back to the home page.
 
-![SpecKit Spec](../../static/images/posts/SpecKitSpec.png)
-
-Or, you can enable Automatic Sync feature which will cause a sync everytime you open the app or go back to home page.
-
-![SpecKit Spec](../../static/images/posts/SpecKitSpec.png)
+{{< ios-screenshot src="/images/posts/sharp-cooking-sync-now.png" alt="Sharp Sync Login" >}}
 
 After the first sync is done, you will see the files in OneDrive
 
-![SpecKit Spec](../../static/images/posts/SpecKitSpec.png)
+{{< ios-screenshot src="/images/posts/sharp-cooking-sync-files.png" alt="Sharp Sync Login" >}}
 
 If multiple devices connect to the same OneDrive account, unique recipes from each device will merge into the larger library.
 

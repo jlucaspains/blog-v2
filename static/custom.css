@@ -43,6 +43,7 @@
     height: 100%;
     object-fit: cover;
     display: block;
+    margin: 0;
 }
 
 /* Compact Dynamic Island */
