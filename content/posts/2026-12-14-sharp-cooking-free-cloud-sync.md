@@ -31,7 +31,7 @@ You can manually sync using the "Sync Now" button or enable the Automatic Sync f
 
 After the first sync is done, you will see the files in OneDrive
 
-{{< ios-screenshot src="/images/posts/sharp-cooking-sync-files.png" alt="Sharp Sync Login" >}}
+{{< ios-screenshot src="/images/posts/sharp-cooking-sync-files.png" alt="Sharp Sync Files" >}}
 
 If multiple devices connect to the same OneDrive account, unique recipes from each device will merge into the larger library.
 
