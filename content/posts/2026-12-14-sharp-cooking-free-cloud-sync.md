@@ -1,41 +1,41 @@
 ---
 layout: post
-title: "Sharp Cooking app adds free cloud sync"
+title: "Sharp Cooking adds free cloud sync with OneDrive"
 date: 2026-12-14
 lastmod: 2026-12-14
 categories:
   - SharpCooking
 description: >-
-    Feature Alert! You can finally sync recipes accross multiple devices using Sharp Cooking. 
+    Sharp Cooking now syncs your recipes across devices for free using OneDrive. Learn how to enable the cloud sync preview while keeping your data private.
 cover:
-    image: "/images/posts/sharp-cooking.png"
-    alt: "TBD"
-    caption: "TBD"
+    image: "/images/posts/sharp-cooking-sync-cover.png"
+    alt: "The same Sharp Cooking bread recipe library shown in a desktop window and on an iPhone"
+    caption: "One recipe library, synced across desktop and mobile"
 ---
 
-~~Sharp Cooking was designed to be private. There are no logins and your data remains local unless you share it yourself. The backend only keeps your recipes for 1 hour if you use cloud share and if you import a recipe from a website, everything is done in memory on the backend. However, this makes challenging to integrate features like sync between devices.~~
+A new preview version of [Sharp Cooking](https://sharpcooking.lpains.net) is now available, and it introduces recipe sync across devices. The feature uses [OneDrive](https://www.microsoft.com/microsoft-365/onedrive) and the [Microsoft Graph API](https://learn.microsoft.com/graph/overview) to store your recipes in a dedicated [app folder](https://learn.microsoft.com/onedrive/developer/rest-api/concepts/special-folders-appfolder), so Sharp Cooking can only access its own folder, not the rest of your files. You do need to sign in with a Microsoft account to use it. However, any tokens generated stay on your device, and your data flows only between your device and Microsoft. Thus, the new feature still conforms to Sharp Cooking's privacy guidelines.
 
-A new preview version of Sharp Cooking is now available that introduces recipe sync accross devices. The new feature uses OneDrive and MS Graph to access a SharpCooking specific folder. You do need to login with OneDrive to use the feature, however, any tokens generated are kept on your device only and all data exchange is exclusively between your device and Microsoft's MS Graph API. Thus, the new feature still conforms to Sharp Cooking privacy guidelines.
+## How to enable cloud sync
 
-To try it out, first enable the feature in Preview Features page:
+To try it out, first enable **Cloud Sync** on the Preview Features page:
 
-{{< ios-screenshot src="/images/posts/sharp-cooking-options.png" alt="Sharp Cooking Options" >}}
+{{< ios-screenshot src="/images/posts/sharp-cooking-options.png" alt="Sharp Cooking Preview Features page with the Enable Cloud Sync toggle turned on" >}}
 
-Login and authorize the Sharp Cooking app to view and update the data in SharpCooking app folder.
+Next, go to **Backup & Sync** under options, select **Cloud Sync** and select **Connect to OneDrive**, sign in, and authorize Sharp Cooking to read and update its app folder.
 
-{{< ios-screenshot src="/images/posts/sharp-cooking-sync-login.png" alt="Sharp Sync Login" >}}
+{{< ios-screenshot src="/images/posts/sharp-cooking-sync-login.png" alt="Sharp Cooking Cloud Sync page with the Connect to OneDrive option" >}}
 
-You can manually sync using the "Sync Now" button or enable the Automatic Sync feature to sync when you go back to the home page.
+You can sync manually with **Sync now**, or turn on **Sync automatically** to sync whenever the app opens and when your connection comes back online.
 
-{{< ios-screenshot src="/images/posts/sharp-cooking-sync-now.png" alt="Sharp Sync Login" >}}
+{{< ios-screenshot src="/images/posts/sharp-cooking-sync-now.png" alt="Sharp Cooking Cloud Sync page connected to OneDrive, showing Sync now and Sync automatically options" >}}
 
-After the first sync is done, you will see the files in OneDrive
+After the first sync, you will see your recipe files in OneDrive:
 
-{{< ios-screenshot src="/images/posts/sharp-cooking-sync-files.png" alt="Sharp Sync Files" >}}
+{{< ios-screenshot src="/images/posts/sharp-cooking-sync-files.png" alt="OneDrive app showing Sharp Cooking recipe files in the SharpCooking recipes folder" >}}
 
-If multiple devices connect to the same OneDrive account, unique recipes from each device will merge into the larger library.
+If multiple devices connect to the same OneDrive account, unique recipes from each device merge into one larger library.
 
-IMPORTANT: this feature is in preview, use it at your own risk. I highly encourage you to review the code and how your login is used.
+**Important:** this feature is in preview, so use it at your own risk. I highly encourage you to review the [code](https://github.com/jlucaspains/sharp-cooking-web) and how your login is used.
 
 Cheers,\
 Lucas
